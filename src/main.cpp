@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <ESP32Servo.h>
 
-constexpr uint8_t kServoPin = 18;            // Change to your actual servo signal pin
+constexpr uint8_t kServoPin = 32;            // Change to your actual servo signal pin
 constexpr uint16_t kMinPulseWidthUs = 500;   // Adjust if your servo needs different min
 constexpr uint16_t kMaxPulseWidthUs = 2500;  // Adjust if your servo needs different max
 constexpr uint16_t kServoRangeDegrees = 270; // DS3225 supports 270 deg
